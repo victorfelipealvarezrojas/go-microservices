@@ -14,7 +14,7 @@ func main() {
 
 	app := Config{}
 
-	log.Println("Stating broker in port: %s", webPort)
+	log.Printf("Stating broker in port: %s", webPort)
 
 	srv := &http.Server{
 		Addr:    fmt.Sprintf(":%s", webPort),
